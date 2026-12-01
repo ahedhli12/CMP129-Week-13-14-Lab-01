@@ -1,5 +1,7 @@
 CMP 129 – Computer Science II
 Weeks 13 and 14 – Lab 1: JavaFX Shapes, Effects, and Media
+Follow the [JavaFX setup guide](JavaFX-VSCode-Setup.md) before starting.
+
 Learning Objectives
 
 After completing this lab, students should be able to:
@@ -150,7 +152,7 @@ The shape should resize immediately as the user moves the slider.
 
 Part 6: Media Player
 
-Add an audio or video file to the project.
+Use the supplied short test tone at `media/sample.wav` or add your own supported audio or video file to the `media/` folder.
 
 Students may use a supported format such as:
 
@@ -272,7 +274,7 @@ Keep these files directly in the repository root:
 Do not create or use a `src` folder.
 
 
-Replace sample.mp3 with the actual name of the media file used.
+Use the actual name of your media file in your code. The supplied example path is `media/sample.wav`.
 
 The Java file may begin with:
 
@@ -289,10 +291,9 @@ Submission
 Students must submit or push:
 
 ShapesMediaApp.java
-Lab-01/media/sample.mp3
-Lab-01/AI-Use-Report.md
+media/sample.wav (or the media file your app uses)
+AI-Use-Report.md
 
-If a different media filename or format is used, submit that file instead.
 
 Suggested commit messages:
 
